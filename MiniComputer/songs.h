@@ -1,0 +1,3 @@
+/*
+    store info about songs
+*/
